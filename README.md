@@ -1,36 +1,130 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 📘 FinAnalyst — Сайт о профессии Финансовый аналитик
 
-## Getting Started
+## 📖 О проекте
 
-First, run the development server:
+**FinAnalyst** — это информационный лендинг о профессии **Финансовый аналитик**, созданный в рамках знакомства с современными технологиями веб-разработки и нейросетями.
 
-```bash
+Сайт рассказывает о профессии через понятные и структурированные блоки:
+- Кто такой финансовый аналитик
+- Чем он занимается
+- Какие навыки нужны
+- Карьерные перспективы
+- Уровень дохода
+
+Проект демонстрирует работу с **Next.js 14+ (App Router)**, **TypeScript**, **Tailwind CSS** и **Ant Design**.
+
+---
+
+## 🛠️ Технологический стек
+
+| Технология | Назначение |
+|------------|------------|
+| **Next.js 14+** | Фреймворк для React с App Router |
+| **TypeScript** | Типизированный JavaScript |
+| **Tailwind CSS** | Утилитарный CSS-фреймворк |
+| **Ant Design (antd)** | Библиотека компонентов (Menu, Card, Button, Typography) |
+| **Vercel** | Платформа для деплоя |
+
+---
+
+## 📁 Структура проекта
+Ваш репозиторий содержит базовый скелет Next.js-приложения. Вот назначение ключевых файлов и папок:
+
+src/: Основная папка с исходным кодом. Внутри, скорее всего, находятся app/ (для App Router) и, возможно, components/.
+
+public/: Содержит статические файлы (изображения, шрифты, фавикон), которые доступны по корневому URL.
+
+package.json: Файл с зависимостями проекта и скриптами для запуска (dev, build, start).
+
+next.config.ts: Конфигурационный файл Next.js (на TypeScript).
+
+tsconfig.json: Конфигурация TypeScript.
+
+postcss.config.mjs: Конфигурация PostCSS (используется с Tailwind CSS).
+
+eslint.config.mjs: Конфигурация ESLint для линтинга кода.
+
+.gitignore: Список файлов и папок, которые не должны попадать в репозиторий (например, node_modules, .next).
+
+README.md: Стандартный файл с описанием проекта от create-next-app.
+
+---
+
+## 🚀 Запуск проекта
+
+### Установка зависимостей
+
+## bash
+npm install
+## Режим разработки
+bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Сайт будет доступен по адресу: http://localhost:3000
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Сборка для production
+bash
+npm run build
+## Запуск production-версии
+bash
+npm start
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🧭 Страницы и навигация
+Страница	Путь	Описание
+Главная	/	Общее описание профессии, ключевые цифры, факты, мотивационная цитата
+О профессии	/about	Кто такой финансовый аналитик, чем занимается, направления работы
+Навыки	/skills	Hard skills и Soft skills, профессиональный инструментарий
+Карьера	/career	Карьерный путь, зарплаты, отрасли применения
+Контакты	/contacts	Контактная информация и форма обратной связи
+Навигация реализована через Ant Design Menu с автоматической подсветкой активного пункта.
 
-## Learn More
+## Промты
+1. Знакомство с нейросетью
+text
+Сделай одну HTML-страницу о профессии [Финансовый аналитик].
 
-To learn more about Next.js, take a look at the following resources:
+Дизайн: минимализм, светлый фон, акцентный цвет — синий. Сверху большой заголовок и короткое описание профессии в 2-3 предложения. Дальше — 3 карточки с фактами о профессии (зарплата, перспективы, что нужно знать). Внизу — цитата или мотивационная фраза. Шрифт — system-ui, sans-serif, адаптив под мобильные.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Верни полный HTML с встроенными стилями в <style>.
+Результат: Создана одностраничная HTML-страница с базовой информацией о профессии.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+2. Структура сайта
+text
+Собери структуру многостраничного сайта на Next.js 14+ (App Router).
+Используй Tailwind CSS для стилей и Ant Design (antd) для компонентов (Button, Card, Menu, Typography).
+Определи какие страницы нужны, опиши блоки на каждой и навигацию.
+Результат: Спроектирована архитектура из 5 страниц, описан контент каждой и навигация.
 
-## Deploy on Vercel
+3. Сборка проекта на Next.js
+text
+Собери deploy-ready проект на Next.js 14+ (App Router) для деплоя на Vercel.
+Стек: Next.js 14+, Tailwind CSS, Ant Design (antd), TypeScript.
+Нужны отдельные страницы, общая навигация через Ant Design Menu и чистая мобильная версия.
+Результат: Создан полностью рабочий Next.js-проект с готовой структурой.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+4. Сборка UI-компонентов
+text
+Создай переиспользуемые UI-компоненты на React + Ant Design + Tailwind CSS.
+Используй Ant Design для базовых элементов (Button, Card, Typography, Space, Tag), Tailwind — для отступов и шрифтов.
+Создай обёртку страницы, кнопку копирования и карточки для контента.
+Результат: Созданы компоненты: LayoutWrapper, HeroSection, StatsSection, FactsSection, QuoteSection, FooterSection.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+5. Редактура текстов
+text
+Перепиши тексты сайта как продуктовый редактор. Убери канцелярит и AI-water.
+Пиши как для друга: короткие предложения, конкретика.
+Каждый блок должен объяснять, зачем что-то нужно, или вести к действию.
+Результат: Тексты стали простыми, понятными и человеческими. Убраны шаблонные фразы.
+
+6. Проверка перед публикацией
+text
+Проверь проект на Next.js перед деплоем на Vercel: навигация, рабочие ссылки, Ant Design компоненты без ошибок, адаптив под мобильные.
+Напиши чеклист из 5 пунктов с OK/проблема по каждому.
+Результат: Составлен чеклист для проверки проекта.
+
+7. Создание страницы по образцу
+text
+Создай новую страницу для Next.js проекта с Ant Design и Tailwind.
+Используй Ant Design Card для карточек, Typography для текстов, Tag для меток.
+Адаптив: на мобилке одна колонка, на десктопе — сетка.
+
